@@ -1,0 +1,15 @@
+body { font-family: Arial, sans-serif; padding: 12px; }
+.container { max-width: 1000px; margin: auto; }
+.grid { display:flex; gap:20px; flex-wrap:wrap; }
+.products { flex: 2; min-width: 300px; }
+.cart { flex: 1; min-width: 260px; border-left: 1px solid #ddd; padding-left: 16px; }
+.prod-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(140px,1fr)); gap:10px; }
+.card { border:1px solid #eee; padding:8px; border-radius:6px; }
+.card .title { font-weight:600; }
+.card .price { margin:6px 0; }
+input { display:block; margin:6px 0; padding:8px; width:100%; box-sizing:border-box; }
+button { padding:8px; border-radius:6px; cursor:pointer; }
+.receipt { margin-top:10px; background:#f7f7f7; padding:8px; border-radius:6px; }
+@media(max-width:700px){
+  .grid { flex-direction:column; }
+}
