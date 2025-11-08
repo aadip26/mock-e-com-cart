@@ -61,17 +61,17 @@ npm run dev
 
 Notes
 
-The project is minimal and intended for a coding assignment.
+. The project is minimal and intended for a coding assignment.
 
-Optional improvements you can add:
+. Optional improvements you can add:
 
-Update quantities in cart.
+. Update quantities in cart.
 
-Add per-user DB persistence.
+. Add per-user DB persistence.
 
-Add more API endpoints.
+. Add more API endpoints.
 
-Add frontend validation or tests.
+. Add frontend validation or tests.
 
 
 
